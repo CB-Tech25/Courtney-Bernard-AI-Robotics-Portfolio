@@ -31,6 +31,13 @@ This portfolio showcases my technical skills, academic projects, practical exper
 
 The following projects represent coursework and practical learning completed throughout my artificial intelligence education. Individual contributions, collaborative work, supporting documentation, and source code references are identified within the respective project repositories.
 
+### Capstone Project
+
+- [Smart Pantry AI — Collaborative Capstone Project](https://github.com/SmartPantry-AI/smartpantry-ai)
+- [Smart Pantry AI — Live Application](https://smartpantry-ai-demo.streamlit.app/)
+
+Smart Pantry AI represents our collaborative final capstone project, bringing together applied artificial intelligence, application development, teamwork, and deployment.
+
 ### Robotics
 
 Projects exploring robotic hardware, programmed movement, sensor integration, autonomous behavior, and human-robot interaction.
