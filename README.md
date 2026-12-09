@@ -35,7 +35,7 @@ My academic experience combines software development, artificial intelligence, r
 ### AI Hardware and Infrastructure
 - System Inventory and Baseline Benchmark
 - [CPU vs. GPU Performance Analysis](AI-Hardware-and-Infrastructure/CPU-GPU-Benchmark/)
-- AI Infrastructure Buyer Challenge: BOM and 3-Year TCO
+- [AI Infrastructure Buyer Challenge: BOM and 3-Year TCO](AI-Hardware-and-Infrastructure/Buyer-Challenge-TCO/)
 
 ### Machine Learning and Artificial Intelligence
 - Machine Learning
