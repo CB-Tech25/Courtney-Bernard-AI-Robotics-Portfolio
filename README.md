@@ -26,6 +26,7 @@ My academic experience combines software development, artificial intelligence, r
 - [PiDog Assembly and Servo Calibration](Robotics/PiDog-Assembly-and-Calibration/)
 - [Robotics Motion Programming and Control](Robotics/Motion-Programming-and-Control/)
 - [Sensor-Driven Behavior and Remote Control](Robotics/Sensor-Driven-Behavior-and-Remote-Control/)
+- [Computer Vision and Autonomous Navigation](Robotics/Computer-Vision-and-Autonomous-Navigation/)
 
 ### Cloud Computing 
 - [Pet Theory: Cloud Run Application](Cloud-Computing/Pet-Theory-Cloud-Run/)
