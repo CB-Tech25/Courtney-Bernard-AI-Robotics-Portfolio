@@ -54,3 +54,17 @@ This project strengthened my understanding of robotics hardware, servo calibrati
 - Expand autonomous behaviors.
 - Incorporate voice-controlled interactions.
 - Explore additional AI-driven capabilities.
+
+## Original Team Repository
+
+[View Full Robotics Project](https://github.com/samirag2010/PiDog-Robot-OS-Platform-2374)
+
+[View Project Scripts](https://github.com/samirag2010/PiDog-Robot-OS-Platform-2374/tree/main/Scripts)
+
+[View Project Videos](https://github.com/samirag2010/PiDog-Robot-OS-Platform-2374/tree/main/Videos)
+
+## Collaboration and Attribution
+
+This project was completed collaboratively by Groups 4 and 6. Samira primarily developed the Python scripts, while my contributions focused on hardware assembly, servo calibration, initial motion testing, and final video editing and production.
+
+The original team repository contains the shared source code and supporting project materials.
