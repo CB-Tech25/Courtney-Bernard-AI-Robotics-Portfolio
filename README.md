@@ -27,6 +27,7 @@ My academic experience combines software development, artificial intelligence, r
 - [Robotics Motion Programming and Control](Robotics/Motion-Programming-and-Control/)
 - [Sensor-Driven Behavior and Remote Control](Robotics/Sensor-Driven-Behavior-and-Remote-Control/)
 - [Computer Vision and Autonomous Navigation](Robotics/Computer-Vision-and-Autonomous-Navigation/)
+- [Voice Interaction and LLM Integration](Robotics/Voice-Interaction-and-LLM-Integration/)
 
 ### Cloud Computing 
 - [Pet Theory: Cloud Run Application](Cloud-Computing/Pet-Theory-Cloud-Run/)
