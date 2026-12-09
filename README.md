@@ -22,11 +22,11 @@ My academic experience combines software development, artificial intelligence, r
 ## Featured Projects
 
 ### Robotics
-- Chorizo, PiDough and the Lost Star
+-- [Chorizo, PiDough and the Lost Star](Robotics/PiDog-Final-Project/)
 - Robotics Assembly and Calibration
 - Motion Control and Autonomous Systems
 
-### Cloud Computing
+### Cloud Computing 
 - Pet Theory: Cloud Run Application
 - Containers and Docker Essentials
 - Kubernetes Orchestration
