@@ -41,10 +41,16 @@ My academic experience combines software development, artificial intelligence, r
 - [CPU vs. GPU Performance Analysis](AI-Hardware-and-Infrastructure/CPU-GPU-Benchmark/)
 - [AI Infrastructure Buyer Challenge: BOM and 3-Year TCO](AI-Hardware-and-Infrastructure/Buyer-Challenge-TCO/)
 
-### Machine Learning and Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Natural Language Processing
+### Machine Learning and Applied AI
+
+- [Auto Scene Assessment Agent — YOLO and CLIP](https://github.com/CB-Tech25/IATI1378_Auto_Scene_Agent)
+- [Smart Food Logger — Image-Based Meal Classification](https://github.com/CB-Tech25/ITAI-1378-Midterm_SmartFoodLogger)
+- [Computer Vision and Applied AI Portfolio](https://github.com/CB-Tech25/CourtneyBernard_AI-Portfolio)
+- [Deep Learning and Artificial Intelligence Portfolio](https://github.com/CB-Tech25/Courtney-Bernard-AI-Portfolio)
+- [Machine Learning Labs](https://github.com/CB-Tech25/ITAI-1371-ML-Labs)
+- [Artificial Intelligence Applications Portfolio](https://github.com/CB-Tech25/Artificial-Intelligence-Applications)
+- [AI Applications Final Project](https://github.com/CB-Tech25/FP_CourtneyBernard_ITAI2372)
+- [Jupyter Notebook and Computer Vision Exploration](https://github.com/CB-Tech25/jupyter-exploration)
 
 ## Education
 
