@@ -29,7 +29,7 @@ My academic experience combines software development, artificial intelligence, r
 ### Cloud Computing 
 - [Pet Theory: Cloud Run Application](Cloud-Computing/Pet-Theory-Cloud-Run/)
 - [Containers and Docker Essentials](Cloud-Computing/Containers-and-Docker/)
-- Kubernetes Orchestration
+- [Kubernetes Orchestration](Cloud-Computing/Kubernetes-Orchestration/)
 - Virtual Private Cloud Networking
 
 ### AI Hardware and Infrastructure
