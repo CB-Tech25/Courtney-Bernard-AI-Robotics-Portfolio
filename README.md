@@ -30,7 +30,7 @@ My academic experience combines software development, artificial intelligence, r
 - [Pet Theory: Cloud Run Application](Cloud-Computing/Pet-Theory-Cloud-Run/)
 - [Containers and Docker Essentials](Cloud-Computing/Containers-and-Docker/)
 - [Kubernetes Orchestration](Cloud-Computing/Kubernetes-Orchestration/)
-- Virtual Private Cloud Networking
+- [Google Compute Engine: Virtual Machines](Cloud-Computing/Compute-Engine-VM/)
 
 ### AI Hardware and Infrastructure
 - System Inventory and Baseline Benchmark
