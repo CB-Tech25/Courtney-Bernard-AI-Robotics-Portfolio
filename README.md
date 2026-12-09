@@ -23,8 +23,8 @@ My academic experience combines software development, artificial intelligence, r
 
 ### Robotics
 - [Chorizo, PiDough and the Lost Star](Robotics/PiDog-Final-Project/)
-- Robotics Assembly and Calibration
-- Motion Control and Autonomous Systems
+- [PiDog Assembly and Servo Calibration](Robotics/PiDog-Assembly-and-Calibration/)
+- [Robotics Motion Programming and Control](Robotics/Motion-Programming-and-Control/)
 
 ### Cloud Computing 
 - [Pet Theory: Cloud Run Application](Cloud-Computing/Pet-Theory-Cloud-Run/)
