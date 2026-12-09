@@ -1,2 +1,66 @@
-# Courtney-Bernard-AI-Robotics-Portfolio
-Professional portfolio showcasing my applied artificial intelligence, robotics, machine learning, cloud computing, and AI infrastructure projects.
+# Courtney Bernard | AI & Robotics Portfolio
+
+## About Me
+
+I am an Artificial Intelligence professional at the beginning of my technology career, a U.S. Army veteran, and an Associate of Applied Science in Artificial Intelligence graduate continuing my bachelor's-level education in AI and Robotics.
+
+My academic experience combines software development, artificial intelligence, robotics, cloud computing, and AI infrastructure. This portfolio showcases my hands-on projects, technical skills, problem-solving abilities, and continued professional growth.
+
+## Technical Skills
+
+| Category | Technologies and Concepts |
+|---|---|
+| Programming | Python, Jupyter Notebook |
+| Artificial Intelligence | Machine Learning, Deep Learning, NLP |
+| Robotics | Raspberry Pi, SunFounder PiDog, Sensors, Servo Motors |
+| Cloud Computing | Google Cloud Platform, Cloud Run, Compute Engine |
+| Containers | Docker, Kubernetes |
+| Networking | VPC, REST APIs, Firewall Configuration |
+| AI Infrastructure | CPU, GPU, Benchmarking, BOM, TCO |
+| Development Tools | Git, GitHub |
+
+## Featured Projects
+
+### Robotics
+- Chorizo, PiDough and the Lost Star
+- Robotics Assembly and Calibration
+- Motion Control and Autonomous Systems
+
+### Cloud Computing
+- Pet Theory: Cloud Run Application
+- Containers and Docker Essentials
+- Kubernetes Orchestration
+- Virtual Private Cloud Networking
+
+### AI Hardware and Infrastructure
+- System Inventory and Baseline Benchmark
+- CPU vs. GPU Performance Analysis
+- AI Infrastructure Buyer Challenge: BOM and 3-Year TCO
+
+### Machine Learning and Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+
+## Education
+
+**Houston Community College**
+
+- Associate of Applied Science in Artificial Intelligence
+- Bachelor's-level AI and Robotics coursework — In Progress
+
+## Professional Interests
+
+- Applied Artificial Intelligence
+- AI Infrastructure and Cloud Technologies
+- Machine Learning
+- Robotics and Automation
+
+## Connect With Me
+
+- LinkedIn: Coming soon
+- GitHub: See my profile
+
+---
+
+This portfolio represents my academic and technical journey and will continue to grow as I develop new skills and complete additional projects.
