@@ -31,6 +31,7 @@ My academic experience combines software development, artificial intelligence, r
 - [Containers and Docker Essentials](Cloud-Computing/Containers-and-Docker/)
 - [Kubernetes Orchestration](Cloud-Computing/Kubernetes-Orchestration/)
 - [Google Compute Engine: Virtual Machines](Cloud-Computing/Compute-Engine-VM/)
+- [Google Cloud Storage](Cloud-Computing/Cloud-Storage/)
 
 ### AI Hardware and Infrastructure
 - System Inventory and Baseline Benchmark
